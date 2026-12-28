@@ -1,0 +1,11 @@
+[project]
+name = "crew-ai-content-generator"
+version = "0.1.0"
+description = "Multi-agent CrewAI content generator with Groq LLM, web search, and Streamlit UI"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "crewai[litellm]>=1.0.0",
+    "ddgs>=9.0.0",
+    "python-dotenv>=1.0.0",
+    "streamlit>=1.40.0",
+]
